@@ -22,3 +22,5 @@ Example:
 `rosbag record -O /data/team_name autobot03/camera_node/image/compressed`  
 `scp duckie@autobot03.local:/data/team_name.bag ./`  
 
+## Images extraction from bagfile
+https://github.com/pro100kot/ros-bagfile-extraction
